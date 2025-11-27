@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f6f6;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDEBAR */
+.left {
+    width: 30%;
+    background: #4e5a71;
+    color: white;
+    padding: 30px;
+}
+
+.profile-pic {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-pic img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit:fill;
+    border: 5px solid #3c4657;
+}
+
+h3 {
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.info, .skills {
+    list-style:disc;
+    padding: 0;
+}
+
+.info li, .skills li {
+    margin: 6px 0;
+}
+
+/* RIGHT AREA */
+.right {
+    width: 70%;
+    padding: 40px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 40px;
+    color: #2b2b2b;
+}
+
+h2 {
+    margin-top: 5px;
+    font-weight: normal;
+    color: #4e5a71;
+}
+
+.about {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 15px;
+}
+
+.job {
+    margin-bottom: 25px;
+}
+
+.company {
+    color: #4e5a71;
+    font-size: 14px;
+}
+
+.refs {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
